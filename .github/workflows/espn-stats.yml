@@ -1,7 +1,7 @@
 name: ESPN stats to Google Sheet
 on:
   schedule:
-    - cron: "0 12 * * *"   # 12:00 UTC = 6:00 AM Central Standard (7:00 AM during daylight time)
+     - cron: "17 9 * * *"   # 12:00 UTC = 6:00 AM Central Standard (7:00 AM during daylight time)
   workflow_dispatch: {}     # lets you run it by hand from the Actions tab
 jobs:
   stats:
